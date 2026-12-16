@@ -205,7 +205,6 @@ def page(meta, page_css, body, site_css):
 <style>
 {css}
 </style>
-<script src="/assets/js/analytics.js" defer></script>
 </head>
 <body>
 {body}

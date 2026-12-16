@@ -1,6 +1,6 @@
 # weronasta.github.io
 
-Portfolio of Weronika Stachurska-Magnuszewska, served by GitHub Pages straight from this branch's files. Plain HTML and CSS, no framework and no JavaScript beyond the optional analytics hook.
+Portfolio of Weronika Stachurska-Magnuszewska, served by GitHub Pages straight from this branch's files. Plain HTML and CSS, no framework, no JavaScript and no analytics.
 
 ## Pages
 
@@ -27,10 +27,6 @@ The pages are generated from the Design canvas "Portfolio case studies mock-up".
 3. Commit the changed files.
 
 `tools/site.css` holds the shared tokens and type styles; the build inlines it into every page.
-
-## Analytics
-
-Off by default. To turn on Google Analytics 4, paste your Measurement ID into `assets/js/analytics.js`. Visitors in the EU need a cookie consent notice before GA4 sets cookies.
 
 ## About, Contact, CV
 
