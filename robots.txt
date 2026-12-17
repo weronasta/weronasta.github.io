@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://weronasta.github.io/sitemap.xml
